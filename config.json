@@ -1,0 +1,18 @@
+{
+  "TolerancePixels": 80,
+  "DelayAfterExitMs": 2000,
+  "WatchProcess": "WorldOfTanks.exe",
+
+  "Processes": [
+    "chrome.exe",
+    "msedge.exe",
+    "Code.exe",
+    "Obsidian.exe",
+    "Notion.exe",
+    "Cursor.exe",
+    "Discord.exe",
+    "Slack.exe",
+    "Spotify.exe",
+    "Antigravity IDE.exe"
+  ]
+}
